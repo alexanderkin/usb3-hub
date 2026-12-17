@@ -1,0 +1,141 @@
+{
+  "name": "usb3-hub",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-17 19:46:29",
+  "updated_at": "2026-12-17 19:46:29",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "USB 3.2 Gen 2 (10Gbps x 5) + Isolated USB 2.0 (480Mbps x 3) Hub",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "46e47c928796398f",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "e7985ea6f994076f": {
+        "uuid": "e7985ea6f994076f",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "0ff99ee6c09fef9b": {
+        "uuid": "0ff99ee6c09fef9b",
+        "name": "Schematic1",
+        "board": "e7985ea6f994076f",
+        "source": "",
+        "version": "1797518918167",
+        "updateTime": 1797518918167
+      }
+    },
+    "sheets": {
+      "9631603c64138419": {
+        "uuid": "9631603c64138419",
+        "title": "01_Power_PD",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797515335832",
+        "updateTime": 1797515335832
+      },
+      "0b572d596ba415ba": {
+        "uuid": "0b572d596ba415ba",
+        "title": "02_Upstream_UFP",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797515336583",
+        "updateTime": 1797515336583
+      },
+      "826dbc0315cf2fc2": {
+        "uuid": "826dbc0315cf2fc2",
+        "title": "03_USB7206C_Core",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797515337313",
+        "updateTime": 1797515337313
+      },
+      "e0cfee117919bdfc": {
+        "uuid": "e0cfee117919bdfc",
+        "title": "04_Downstream_TypeC_10G",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797518917444",
+        "updateTime": 1797518917444
+      },
+      "4d151fba4558817b": {
+        "uuid": "4d151fba4558817b",
+        "title": "05_Downstream_TypeA_10G",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 5,
+        "source": "",
+        "version": "1797518916746",
+        "updateTime": 1797518916746
+      },
+      "e6827bcf4cafd5d5": {
+        "uuid": "e6827bcf4cafd5d5",
+        "title": "06_Isolated_USB2",
+        "schematic_uuid": "0ff99ee6c09fef9b",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797518918167",
+        "updateTime": 1797518918167
+      }
+    },
+    "pcbs": {
+      "db95ee83d8bf76bc": {
+        "uuid": "db95ee83d8bf76bc",
+        "title": "PCB1",
+        "board": "e7985ea6f994076f",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797519111498",
+        "updateTime": 1797519111498
+      }
+    },
+    "panels": {
+      "9c89dbbdc1523c00": {
+        "uuid": "9c89dbbdc1523c00",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "46e47c928796398f",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
