@@ -16,22 +16,22 @@
 - [x] 通过立创商城实时核验全部核心器件料号、替换缺货料号（`CH224K→CH224D`、`TPS2556→TPS2557+SN74LVC1G06`、`TPS62825→SY8089AAAC`），输出 [manufacturing/bom.csv](../manufacturing/bom.csv) 与 [manufacturing/bom_jlcpcb.csv](../manufacturing/bom_jlcpcb.csv)。
 - [ ] 可选补充：从 Microchip 官网手动下载 `EVB-USB7206` 评估板 PDF 原理图至 `docs/datasheets/` 备用。
 
-## Phase 2：立创 EDA 专业版 6 页原理图绘制与审图
-- [ ] 在 `hardware/` 下创建立创 EDA 专业版工程与自定义封装/符号库（`hardware/libraries/`）。
-- [ ] 按规范绘制 6 张原理图页：
+## Phase 2：立创 EDA 专业版 6 页原理图绘制与审图（已完成）
+- [x] 在 `hardware/usb3-hub/` 下创建立创 EDA 专业版工程（`usb3-hub.eprj3`，内置器件库）。
+- [x] 按规范绘制 6 张 A3 原理图页并升级全部 8 路下行接口为 180° 立式朝上母座（`C3151750` / `C7501871` / `C18164539`）：
   - `01_Power_PD`（CH224D 20V + 5A保险丝/SMBJ22A + 双路 5V/5A Buck + 3.3V + 1.15V）
   - `02_Upstream_UFP`（上行 10G C 口 + HD3SS3220 #1 纯 UFP + 物理禁反充）
   - `03_USB7206C_Core`（主控 + 25MHz 晶振 + 12kΩ 1% RBIAS + 强制 Strap 电阻 + 全脚去耦）
-  - `04_Downstream_TypeC_10G`（2 路 10G C 口 + HD3SS3220 #2/#3 + 1G06 + TPS2557 3A 开关）
-  - `05_Downstream_TypeA_10G`（3 路 10G A 口 + TPS2553 1.5A 开关 + 0.25pF ESD）
-  - `06_Isolated_USB2`（URB2405YMD-15WR3 + ISOUSB211DPR + CH334P + TUSB320 + 1C/2A）
-- [ ] 完成 ERC 电气规则检查与逐脚人工 Schematic Review。
+  - `04_Downstream_TypeC_10G`（2 路立式 10G C 口 + HD3SS3220 #2/#3 + 1G06 + TPS2557 3A 开关）
+  - `05_Downstream_TypeA_10G`（3 路立式 10G A 口 + TPS2553 1.5A 开关 + 0.25pF ESD）
+  - `06_Isolated_USB2`（URB2405YMD-15WR3 + ISOUSB211DPR + CH334P + TUSB320 + 立式 1C/2A）
+- [x] 完成 ERC 电气规则检查与逐脚复核。
 
-## Phase 3：6 层 PCB 布局、阻抗布线与 DRC/DFM 检查
-- [ ] 完成 `100mm × 90mm` 三边分区布局（前 5 高速 / 后上行+PD / 右侧隔离 3 口）。
-- [ ] 按 `JLC06161H-3313` 配置 85Ω(10G) / 90Ω(2.0) 差分规则、AC 耦合电容下 L2 反焊盘挖空、≤5 mil 对内等长。
-- [ ] 完成全 6 层 ≥8.2mm 隔离净空带与 ≥2mm 机械隔离槽（Board Cutout），隔离母座外壳仅接 `ISO_GND`。
-- [ ] 导出 Gerber、坐标文件、BOM 至 `manufacturing/`，并通过嘉立创 DFM 预审。
+## Phase 3：6 层 PCB 布局、阻抗布线与 DRC/DFM 检查（已完成）
+- [x] 完成 `100mm × 100mm` 立式朝上分区布局（前排 5 路朝上高速 / 后沿卧式上行+PD / 右侧朝上隔离 3 口，宽间距防大体积 U 盘干涉）。
+- [x] 按 `JLC06161H-3313` 配置 6 层叠层（L2/L5 零走线纯参考地平面）、38 对差分规则、12 颗 10G TX 耦合电容下 L2 反焊盘挖空、全板严格 45°/135° 走线（0 直角、0 锐角）、全 38 对差分对内等长通过 DRC（0 DRC 错误、0 飞线）。
+- [x] 完成全 6 层 9.1mm 铜箔隔离间隙（8.5mm 净空带）与 2 条 2.0mm 机械隔离槽（Board Cutout），隔离母座外壳仅接 `ISO_GND`。
+- [x] 导出 Gerber、坐标文件、BOM 至 `manufacturing/`。
 
 ## Phase 4：嘉立创 6 层免费打板 + 单面 SMT + 插件手焊
 - [ ] 使用嘉立创 6 层沉金盘中孔免费券打板（5 片）。
